@@ -8,6 +8,7 @@ Le note vengono generate automaticamente analizzando l'audio: attacchi, battito 
 - 4 difficoltà (3–5 corsie), tasti `D F J K L`, `Spazio` per l'Overdrive, `Esc` per la pausa
 - Note tenute, accordi, combo e moltiplicatori, record salvati nel browser
 - Calibrazione del ritardo per cuffie e casse
+- Funziona anche su telefono e tablet: tocca e tieni le corsie, pulsante ⚡ per l'Overdrive
 
 **In locale:** `npm start` (oppure `node tools/server.mjs`) e apri http://localhost:5173.
 Il server legge la cartella `../Music`. Per aggiornare i brani della versione online: `node tools/build-songs.mjs`, poi commit e push.

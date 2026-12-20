@@ -1,11 +1,11 @@
 {
   "_doc": "Valori di gameplay del gioco ritmico. Schema descritto in design/gdd/rhythm-core.md. Tempi in secondi, energia e overdrive in frazioni 0..1.",
   "lane_colors": [
-    "#2de2e6",
-    "#ff3caa",
-    "#b6ff3b",
-    "#ffb52e",
-    "#9b6bff"
+    "#ff3b30",
+    "#ffd60a",
+    "#32d7ff",
+    "#ff8a1f",
+    "#c77dff"
   ],
   "keys": {
     "3": [
@@ -85,7 +85,8 @@
       "density": 0.4,
       "min_gap": 0.34,
       "chord_percentile": 2.0,
-      "sustain_min_gap": 0.9
+      "sustain_min_gap": 0.9,
+      "icon": "🎸"
     },
     {
       "id": "medio",
@@ -94,7 +95,8 @@
       "density": 0.62,
       "min_gap": 0.21,
       "chord_percentile": 0.97,
-      "sustain_min_gap": 0.75
+      "sustain_min_gap": 0.75,
+      "icon": "🔥"
     },
     {
       "id": "difficile",
@@ -103,7 +105,8 @@
       "density": 0.82,
       "min_gap": 0.14,
       "chord_percentile": 0.9,
-      "sustain_min_gap": 0.6
+      "sustain_min_gap": 0.6,
+      "icon": "💀"
     },
     {
       "id": "esperto",
@@ -112,7 +115,8 @@
       "density": 1.0,
       "min_gap": 0.095,
       "chord_percentile": 0.82,
-      "sustain_min_gap": 0.5
+      "sustain_min_gap": 0.5,
+      "icon": "⚡"
     }
   ],
   "judgements": [
@@ -153,7 +157,8 @@
   },
   "combo": {
     "notes_per_multiplier": 10,
-    "max_multiplier": 4
+    "max_multiplier": 4,
+    "milestone_every": 25
   },
   "sustain": {
     "points_per_second": 60,
@@ -198,5 +203,10 @@
     "4": 1.05,
     "0": 0.85
   },
-  "visual_lead_seconds": 0.012
+  "visual_lead_seconds": 0.012,
+  "count_in": {
+    "beats": 4,
+    "interval": 0.5
+  },
+  "clock_max_drift": 0.12
 }

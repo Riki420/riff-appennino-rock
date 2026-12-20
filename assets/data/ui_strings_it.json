@@ -1,0 +1,20 @@
+{
+  "_doc": "Testi dell'interfaccia (italiano). Le frasi vengono scelte a caso.",
+  "count_in": ["UNO", "DUE", "TRE", "QUATTRO!"],
+  "milestone_phrases": ["SPACCA!", "ROCK ON!", "INFERNALE!", "CHE RIFF!", "SEI UNA BESTIA!", "PUBBLICO IN DELIRIO!", "LEGGENDA!"],
+  "overdrive_on": "OVERDRIVE!",
+  "overdrive_ready": "OVERDRIVE PRONTO",
+  "ranks": [
+    { "min_stars": 5, "title": "LEGGENDA DEL ROCK", "line": "Il pubblico chiede il bis!" },
+    { "min_stars": 4, "title": "ROCKSTAR", "line": "Hai fatto tremare il palco." },
+    { "min_stars": 3, "title": "BELLA SUONATA", "line": "Il locale è caldo, continua così." },
+    { "min_stars": 2, "title": "BUONA LA PRIMA", "line": "Ancora un paio di prove e ci siamo." },
+    { "min_stars": 1, "title": "TORNA IN SALA PROVE", "line": "Accorda la chitarra e riprova." }
+  ],
+  "failed_title": "FISCHIATO DAL PUBBLICO",
+  "failed_line": "Il fonico ti ha staccato la spina. Riprova!",
+  "new_record": "NUOVO RECORD!",
+  "loading": ["Accordo la chitarra…", "Attacco il jack…", "Alzo il volume a 11…", "Controllo le casse…"],
+  "keys_hint": "Tasti {keys} · Spazio = Overdrive · Esc = pausa",
+  "touch_hint": "Tocca e tieni le corsie · ⚡ = Overdrive"
+}
