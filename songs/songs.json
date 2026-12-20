@@ -1,0 +1,40 @@
+{
+  "songs": [
+    {
+      "file": "Cinque minuti di silenzio.mp3",
+      "url": "songs/cinque-minuti-di-silenzio.mp3"
+    },
+    {
+      "file": "Fermio - Appennino Bolognese.mp3",
+      "url": "songs/fermio-appennino-bolognese.mp3"
+    },
+    {
+      "file": "Fermio - Montefredente (Video ufficiale).mp3",
+      "url": "songs/fermio-montefredente-video-ufficiale.mp3"
+    },
+    {
+      "file": "Fermio - San Benedetto Val Di Sambro.mp3",
+      "url": "songs/fermio-san-benedetto-val-di-sambro.mp3"
+    },
+    {
+      "file": "Hei fratello.mp3",
+      "url": "songs/hei-fratello.mp3"
+    },
+    {
+      "file": "Lana Punk ＂ Caramelle a grappolo ＂.mp3",
+      "url": "songs/lana-punk-caramelle-a-grappolo.mp3"
+    },
+    {
+      "file": "Lana Punk ＂Paranoia＂ concerto Lazzaretto Davidone Rock Bologna 2022 Grande serata.mp3",
+      "url": "songs/lana-punk-paranoia-concerto-lazzaretto-davidone-rock-bologna-2022-grande-serata.mp3"
+    },
+    {
+      "file": "Lana Punk ＂Vaccarana＂ sala prove......mp3",
+      "url": "songs/lana-punk-vaccarana-sala-prove.mp3"
+    },
+    {
+      "file": "Non mi sento più reale.mp3",
+      "url": "songs/non-mi-sento-piu-reale.mp3"
+    }
+  ]
+}

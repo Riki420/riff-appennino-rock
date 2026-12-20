@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RIFF — Appennino Rock</title>
+  <link rel="stylesheet" href="src/ui/style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <section id="menu" class="screen">
+    <header>
+      <h1>RIFF<span>Appennino Rock</span></h1>
+      <p class="sub">Scegli un brano, scegli la difficoltà, suona.</p>
+    </header>
+    <div class="menu-grid">
+      <div class="panel songs">
+        <h2>Brani</h2>
+        <ul id="song-list"></ul>
+        <p class="dim small"><span id="music-folder"></span></p>
+      </div>
+      <div class="panel side">
+        <h2>Difficoltà</h2>
+        <div id="difficulties" class="diffs"></div>
+        <p id="keys-hint" class="hint"></p>
+        <button id="btn-play" class="big">SUONA ▶</button>
+        <p class="dim small">↑↓ brano · ←→ difficoltà · Invio per iniziare</p>
+        <h2>Impostazioni</h2>
+        <label>Velocità note <output id="set-speed-val"></output>
+          <input id="set-speed" type="range" min="0.5" max="2" step="0.05"></label>
+        <label>Calibrazione ritardo <output id="set-offset-val"></output>
+          <input id="set-offset" type="range" min="-200" max="200" step="5"></label>
+        <p class="dim small">Se colpisci sempre "in ritardo", sposta verso +; se in anticipo, verso −. Con cuffie Bluetooth serve spesso +100…+200.</p>
+        <label>Volume <output id="set-volume-val"></output>
+          <input id="set-volume" type="range" min="0" max="1" step="0.05"></label>
+        <label class="check"><input id="set-nofail" type="checkbox"> Modalità senza fallimento</label>
+      </div>
+    </div>
+  </section>
+
+  <section id="loading" class="screen" hidden>
+    <div class="center">
+      <div class="spinner"></div>
+      <h2 id="loading-title"></h2>
+      <p id="loading-text"></p>
+    </div>
+  </section>
+
+  <section id="play" class="screen overlay-free" hidden></section>
+
+  <div id="pause" class="modal" hidden>
+    <div class="panel center">
+      <h2>Pausa</h2>
+      <button id="btn-resume" class="big">Riprendi</button>
+      <button id="btn-restart">Ricomincia</button>
+      <button id="btn-quit">Torna al menu</button>
+    </div>
+  </div>
+
+  <section id="results" class="screen" hidden>
+    <div class="panel center results">
+      <h2 id="res-head"></h2>
+      <p id="res-song" class="dim"></p>
+      <div id="res-stars" class="stars"></div>
+      <div id="res-score" class="score"></div>
+      <div id="res-stats" class="stats"></div>
+      <div class="row">
+        <button id="btn-again" class="big">Riprova</button>
+        <button id="btn-menu">Menu</button>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

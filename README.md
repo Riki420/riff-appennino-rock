@@ -1,3 +1,24 @@
+# RIFF — Appennino Rock
+
+Gioco ritmico a corsie nel browser con i brani di band dell'Appennino bolognese.
+Le note vengono generate automaticamente analizzando l'audio: attacchi, battito e "colore" del suono.
+
+**▶ Gioca: https://riki420.github.io/riff-appennino-rock/**
+
+- 4 difficoltà (3–5 corsie), tasti `D F J K L`, `Spazio` per l'Overdrive, `Esc` per la pausa
+- Note tenute, accordi, combo e moltiplicatori, record salvati nel browser
+- Calibrazione del ritardo per cuffie e casse
+
+**In locale:** `npm start` (oppure `node tools/server.mjs`) e apri http://localhost:5173.
+Il server legge la cartella `../Music`. Per aggiornare i brani della versione online: `node tools/build-songs.mjs`, poi commit e push.
+
+**Test:** `npm test`
+
+I brani in `songs/` appartengono ai rispettivi autori e sono inclusi con il loro permesso.
+Il codice del gioco è costruito sul template [Claude Code Game Studios](https://github.com/donchitos/claude-code-game-studios) (licenza MIT), la cui documentazione segue qui sotto.
+
+---
+
 <p align="center">
   <h1 align="center">Claude Code Game Studios</h1>
   <p align="center">

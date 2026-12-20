@@ -1,0 +1,11 @@
+{
+  "name": "riff-appennino-rock",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Gioco ritmico a corsie con spartiti generati automaticamente dai brani nella cartella Music.",
+  "scripts": {
+    "start": "node tools/server.mjs 5173",
+    "test": "node --test \"tests/unit/**/*.test.mjs\""
+  }
+}

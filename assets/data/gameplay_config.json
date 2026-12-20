@@ -1,0 +1,202 @@
+{
+  "_doc": "Valori di gameplay del gioco ritmico. Schema descritto in design/gdd/rhythm-core.md. Tempi in secondi, energia e overdrive in frazioni 0..1.",
+  "lane_colors": [
+    "#2de2e6",
+    "#ff3caa",
+    "#b6ff3b",
+    "#ffb52e",
+    "#9b6bff"
+  ],
+  "keys": {
+    "3": [
+      [
+        "KeyF",
+        "ArrowLeft"
+      ],
+      [
+        "KeyJ",
+        "ArrowDown"
+      ],
+      [
+        "KeyK",
+        "ArrowRight"
+      ]
+    ],
+    "4": [
+      [
+        "KeyD"
+      ],
+      [
+        "KeyF"
+      ],
+      [
+        "KeyJ"
+      ],
+      [
+        "KeyK"
+      ]
+    ],
+    "5": [
+      [
+        "KeyD"
+      ],
+      [
+        "KeyF"
+      ],
+      [
+        "KeyJ"
+      ],
+      [
+        "KeyK"
+      ],
+      [
+        "KeyL"
+      ]
+    ]
+  },
+  "key_labels": {
+    "3": [
+      "F",
+      "J",
+      "K"
+    ],
+    "4": [
+      "D",
+      "F",
+      "J",
+      "K"
+    ],
+    "5": [
+      "D",
+      "F",
+      "J",
+      "K",
+      "L"
+    ]
+  },
+  "overdrive_keys": [
+    "Space"
+  ],
+  "difficulties": [
+    {
+      "id": "facile",
+      "name": "Facile",
+      "lanes": 3,
+      "density": 0.4,
+      "min_gap": 0.34,
+      "chord_percentile": 2.0,
+      "sustain_min_gap": 0.9
+    },
+    {
+      "id": "medio",
+      "name": "Medio",
+      "lanes": 4,
+      "density": 0.62,
+      "min_gap": 0.21,
+      "chord_percentile": 0.97,
+      "sustain_min_gap": 0.75
+    },
+    {
+      "id": "difficile",
+      "name": "Difficile",
+      "lanes": 5,
+      "density": 0.82,
+      "min_gap": 0.14,
+      "chord_percentile": 0.9,
+      "sustain_min_gap": 0.6
+    },
+    {
+      "id": "esperto",
+      "name": "Esperto",
+      "lanes": 5,
+      "density": 1.0,
+      "min_gap": 0.095,
+      "chord_percentile": 0.82,
+      "sustain_min_gap": 0.5
+    }
+  ],
+  "judgements": [
+    {
+      "id": "perfect",
+      "label": "PERFETTO",
+      "window": 0.045,
+      "points": 100,
+      "energy": 0.025,
+      "overdrive": 0.012,
+      "color": "#fff27a"
+    },
+    {
+      "id": "great",
+      "label": "OTTIMO",
+      "window": 0.09,
+      "points": 70,
+      "energy": 0.018,
+      "overdrive": 0.008,
+      "color": "#7affc1"
+    },
+    {
+      "id": "good",
+      "label": "BUONO",
+      "window": 0.135,
+      "points": 40,
+      "energy": 0.01,
+      "overdrive": 0.004,
+      "color": "#7ac8ff"
+    }
+  ],
+  "miss": {
+    "label": "MANCATA",
+    "energy": -0.045,
+    "color": "#ff5a5a",
+    "volume_dip": 0.45,
+    "volume_dip_time": 0.25
+  },
+  "combo": {
+    "notes_per_multiplier": 10,
+    "max_multiplier": 4
+  },
+  "sustain": {
+    "points_per_second": 60,
+    "release_grace": 0.08
+  },
+  "overdrive": {
+    "min_to_activate": 0.5,
+    "drain_per_second": 0.08,
+    "multiplier": 2
+  },
+  "energy": {
+    "start": 0.7
+  },
+  "star_thresholds": [
+    0.5,
+    0.7,
+    0.85,
+    0.95
+  ],
+  "lead_in": 2.5,
+  "lookahead_seconds": 1.6,
+  "defaults": {
+    "speed": 1.0,
+    "offset_ms": 0,
+    "no_fail": false,
+    "volume": 0.9
+  },
+  "analysis": {
+    "threshold_mul": 1.25,
+    "window_seconds": 0.4,
+    "min_spacing": 0.07,
+    "refine_window": 0.03,
+    "tempo_center_bpm": 120,
+    "min_bpm": 60,
+    "max_bpm": 200,
+    "beat_tightness": 300,
+    "beat_snap_window": 0.035
+  },
+  "grid_bonus": {
+    "1": 1.6,
+    "2": 1.25,
+    "4": 1.05,
+    "0": 0.85
+  },
+  "visual_lead_seconds": 0.012
+}
